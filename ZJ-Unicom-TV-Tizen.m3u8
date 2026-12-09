@@ -1,163 +1,163 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="CCTV1" group-title="央视",CCTV1
+#EXTINF:-1 tvg-name="CCTV1" tvg-logo="https://myepg.org/Logo/CCTV1.png" group-title="央视",CCTV1
 http://124.90.44.40:6060/010/2/00000001000000060000000000000469/index.m3u8?virtualDomain=010.live_hls.zte.com
-#EXTINF:-1 tvg-name="CCTV2" group-title="央视",CCTV2
+#EXTINF:-1 tvg-name="CCTV2" tvg-logo="https://myepg.org/Logo/CCTV2.png" group-title="央视",CCTV2
 http://124.90.44.40:6060/010/2/00000001000000060000000000000471/index.m3u8?virtualDomain=010.live_hls.zte.com
-#EXTINF:-1 tvg-name="CCTV3" group-title="央视",CCTV3
+#EXTINF:-1 tvg-name="CCTV3" tvg-logo="https://myepg.org/Logo/CCTV3.png" group-title="央视",CCTV3
 http://124.90.44.40:6060/010/2/00000001000000060000000000000642/index.m3u8?virtualDomain=010.live_hls.zte.com
-#EXTINF:-1 tvg-name="CCTV4" group-title="央视",CCTV4
+#EXTINF:-1 tvg-name="CCTV4" tvg-logo="https://myepg.org/Logo/CCTV4.png" group-title="央视",CCTV4
 http://124.90.44.40:6060/010/2/00000009000000060000000000002077/index.m3u8?virtualDomain=010.live_hls.zte.com
-#EXTINF:-1 tvg-name="CCTV5" group-title="央视",CCTV5
+#EXTINF:-1 tvg-name="CCTV5" tvg-logo="https://myepg.org/Logo/CCTV5.png" group-title="央视",CCTV5
 http://124.90.44.40:6060/010/2/00000001000000060000000000000643/index.m3u8?virtualDomain=010.live_hls.zte.com
-#EXTINF:-1 tvg-name="CCTV5+" group-title="央视",CCTV5+
+#EXTINF:-1 tvg-name="CCTV5+" tvg-logo="https://myepg.org/Logo/CCTV5+.png" group-title="央视",CCTV5+
 http://124.90.44.40:6060/010/2/00000001000000060000000000000788/index.m3u8?virtualDomain=010.live_hls.zte.com
-#EXTINF:-1 tvg-name="CCTV6" group-title="央视",CCTV6
+#EXTINF:-1 tvg-name="CCTV6" tvg-logo="https://myepg.org/Logo/CCTV6.png" group-title="央视",CCTV6
 http://124.90.44.40:6060/010/2/00000001000000060000000000000644/index.m3u8?virtualDomain=010.live_hls.zte.com
-#EXTINF:-1 tvg-name="CCTV7" group-title="央视",CCTV7
+#EXTINF:-1 tvg-name="CCTV7" tvg-logo="https://myepg.org/Logo/CCTV7.png" group-title="央视",CCTV7
 http://124.90.44.40:6060/010/2/00000001000000060000000000000472/index.m3u8?virtualDomain=010.live_hls.zte.com
-#EXTINF:-1 tvg-name="CCTV8" group-title="央视",CCTV8
+#EXTINF:-1 tvg-name="CCTV8" tvg-logo="https://myepg.org/Logo/CCTV8.png" group-title="央视",CCTV8
 http://124.90.44.40:6060/010/2/00000001000000060000000000000645/index.m3u8?virtualDomain=010.live_hls.zte.com
-#EXTINF:-1 tvg-name="CCTV9" group-title="央视",CCTV9
+#EXTINF:-1 tvg-name="CCTV9" tvg-logo="https://myepg.org/Logo/CCTV9.png" group-title="央视",CCTV9
 http://124.90.44.40:6060/010/2/00000001000000060000000000000473/index.m3u8?virtualDomain=010.live_hls.zte.com
-#EXTINF:-1 tvg-name="CCTV10" group-title="央视",CCTV10
+#EXTINF:-1 tvg-name="CCTV10" tvg-logo="https://myepg.org/Logo/CCTV10.png" group-title="央视",CCTV10
 http://124.90.44.40:6060/010/2/00000001000000060000000000000474/index.m3u8?virtualDomain=010.live_hls.zte.com
-#EXTINF:-1 tvg-name="CCTV11" group-title="央视",CCTV11
+#EXTINF:-1 tvg-name="CCTV11" tvg-logo="https://myepg.org/Logo/CCTV11.png" group-title="央视",CCTV11
 http://124.90.44.40:6060/010/2/20002000000000010000000002750676/index.m3u8?virtualDomain=010.live_hls.zte.com
-#EXTINF:-1 tvg-name="CCTV12" group-title="央视",CCTV12
+#EXTINF:-1 tvg-name="CCTV12" tvg-logo="https://myepg.org/Logo/CCTV12.png" group-title="央视",CCTV12
 http://124.90.44.40:6060/010/2/00000001000000060000000000000476/index.m3u8?virtualDomain=010.live_hls.zte.com
-#EXTINF:-1 tvg-name="CCTV13" group-title="央视",CCTV13
+#EXTINF:-1 tvg-name="CCTV13" tvg-logo="https://myepg.org/Logo/CCTV13.png" group-title="央视",CCTV13
 http://124.90.44.40:6060/010/2/00000001000000060000000000000793/index.m3u8?virtualDomain=010.live_hls.zte.com
-#EXTINF:-1 tvg-name="CCTV14" group-title="央视",CCTV14
+#EXTINF:-1 tvg-name="CCTV14" tvg-logo="https://myepg.org/Logo/CCTV14.png" group-title="央视",CCTV14
 http://124.90.44.40:6060/010/2/00000001000000060000000000000477/index.m3u8?virtualDomain=010.live_hls.zte.com
-#EXTINF:-1 tvg-name="CCTV15" group-title="央视",CCTV15
+#EXTINF:-1 tvg-name="CCTV15" tvg-logo="https://myepg.org/Logo/CCTV15.png" group-title="央视",CCTV15
 http://124.90.44.40:6060/010/2/00000001000000060000000000000437/index.m3u8?virtualDomain=010.live_hls.zte.com
-#EXTINF:-1 tvg-name="CCTV17" group-title="央视",CCTV17
+#EXTINF:-1 tvg-name="CCTV17" tvg-logo="https://myepg.org/Logo/CCTV17.png" group-title="央视",CCTV17
 http://124.90.44.40:6060/010/2/00000001000000060000000000000799/index.m3u8?virtualDomain=010.live_hls.zte.com
-#EXTINF:-1 tvg-name="CGTN" group-title="央视",CGTN
+#EXTINF:-1 tvg-name="CGTN" tvg-logo="https://myepg.org/Logo/CGTN.png" group-title="央视",CGTN
 http://124.90.44.40:6060/010/2/00000001000000060000000000000479/index.m3u8?virtualDomain=010.live_hls.zte.com
-#EXTINF:-1 tvg-name="CGTN西语" group-title="央视",CGTN西语
+#EXTINF:-1 tvg-name="CGTN西语" tvg-logo="https://myepg.org/Logo/CGTN西班牙语.png" group-title="央视",CGTN西语
 http://124.90.44.40:6060/010/2/00000001000000060000000000000800/index.m3u8?virtualDomain=010.live_hls.zte.com
-#EXTINF:-1 tvg-name="CGTN法语" group-title="央视",CGTN法语
+#EXTINF:-1 tvg-name="CGTN法语" tvg-logo="https://myepg.org/Logo/CGTN法语.png" group-title="央视",CGTN法语
 http://124.90.44.40:6060/010/2/00000001000000060000000000000801/index.m3u8?virtualDomain=010.live_hls.zte.com
-#EXTINF:-1 tvg-name="CGTN俄语" group-title="央视",CGTN俄语
+#EXTINF:-1 tvg-name="CGTN俄语" tvg-logo="https://myepg.org/Logo/CGTN俄罗斯语.png" group-title="央视",CGTN俄语
 http://124.90.44.40:6060/010/2/00000001000000060000000000000803/index.m3u8?virtualDomain=010.live_hls.zte.com
-#EXTINF:-1 tvg-name="CGTN阿语" group-title="央视",CGTN阿语
+#EXTINF:-1 tvg-name="CGTN阿语" tvg-logo="https://myepg.org/Logo/CGTN阿拉伯语.png" group-title="央视",CGTN阿语
 http://124.90.44.40:6060/010/2/00000001000000060000000000000802/index.m3u8?virtualDomain=010.live_hls.zte.com
 #EXTINF:-1 tvg-name="CCTV4K" group-title="央视",CCTV4K
 http://124.90.44.40:6060/010/2/00000009000000060000000000002107/index.m3u8?virtualDomain=010.live_hls.zte.com
-#EXTINF:-1 tvg-name="CCTV16-4K" group-title="央视",CCTV16-4K
+#EXTINF:-1 tvg-name="CCTV16-4K" tvg-logo="https://myepg.org/Logo/CCTV16.png" group-title="央视",CCTV16-4K
 http://124.90.44.40:6060/010/2/01000010000000060000000000002818/index.m3u8?virtualDomain=010.live_hls.zte.com
-#EXTINF:-1 tvg-name="安徽卫视" group-title="卫视",安徽卫视
+#EXTINF:-1 tvg-name="安徽卫视" tvg-logo="https://myepg.org/Logo/安徽卫视.png" group-title="卫视",安徽卫视
 http://124.90.44.40:6060/010/2/00000001000000060000000000000459/index.m3u8?virtualDomain=010.live_hls.zte.com
-#EXTINF:-1 tvg-name="北京卫视" group-title="卫视",北京卫视
+#EXTINF:-1 tvg-name="北京卫视" tvg-logo="https://myepg.org/Logo/北京卫视4K.png" group-title="卫视",北京卫视
 http://124.90.44.40:6060/010/2/00000001000000060000000000000449/index.m3u8?virtualDomain=010.live_hls.zte.com
 #EXTINF:-1 tvg-name="北京卫视4K" group-title="卫视",北京卫视4K
 http://124.90.44.40:6060/010/2/01000010000000060000000000002865/index.m3u8?virtualDomain=010.live_hls.zte.com
-#EXTINF:-1 tvg-name="重庆卫视" group-title="卫视",重庆卫视
+#EXTINF:-1 tvg-name="重庆卫视" tvg-logo="https://myepg.org/Logo/重庆卫视.png" group-title="卫视",重庆卫视
 http://124.90.44.40:6060/010/2/00000001000000060000000000000585/index.m3u8?virtualDomain=010.live_hls.zte.com
-#EXTINF:-1 tvg-name="东方卫视" group-title="卫视",东方卫视
+#EXTINF:-1 tvg-name="东方卫视" tvg-logo="https://myepg.org/Logo/东方卫视.png" group-title="卫视",东方卫视
 http://124.90.44.40:6060/010/2/00000001000000060000000000000478/index.m3u8?virtualDomain=010.live_hls.zte.com
 #EXTINF:-1 tvg-name="东方卫视4K" group-title="卫视",东方卫视4K
 http://124.90.44.40:6060/010/2/00000009000000060000000000002067/index.m3u8?virtualDomain=010.live_hls.zte.com
-#EXTINF:-1 tvg-name="甘肃卫视" group-title="卫视",甘肃卫视
+#EXTINF:-1 tvg-name="甘肃卫视" tvg-logo="https://myepg.org/Logo/甘肃卫视.png" group-title="卫视",甘肃卫视
 http://124.90.44.40:6060/010/2/00000001000000060000000000000594/index.m3u8?virtualDomain=010.live_hls.zte.com
-#EXTINF:-1 tvg-name="广东卫视" group-title="卫视",广东卫视
+#EXTINF:-1 tvg-name="广东卫视" tvg-logo="https://myepg.org/Logo/广东卫视4K.png" group-title="卫视",广东卫视
 http://124.90.44.40:6060/010/2/00000001000000060000000000000395/index.m3u8?virtualDomain=010.live_hls.zte.com
 #EXTINF:-1 tvg-name="广东卫视4K" group-title="卫视",广东卫视4K
 http://124.90.44.40:6060/010/2/01000010000000060000000000002877/index.m3u8?virtualDomain=010.live_hls.zte.com
-#EXTINF:-1 tvg-name="广西卫视" group-title="卫视",广西卫视
+#EXTINF:-1 tvg-name="广西卫视" tvg-logo="https://myepg.org/Logo/广西卫视.png" group-title="卫视",广西卫视
 http://124.90.44.40:6060/010/2/20002000000000010000000002776028/index.m3u8?virtualDomain=010.live_hls.zte.com
-#EXTINF:-1 tvg-name="贵州卫视" group-title="卫视",贵州卫视
+#EXTINF:-1 tvg-name="贵州卫视" tvg-logo="https://myepg.org/Logo/贵州卫视.png" group-title="卫视",贵州卫视
 http://124.90.44.40:6060/010/2/00000001000000060000000000000584/index.m3u8?virtualDomain=010.live_hls.zte.com
-#EXTINF:-1 tvg-name="海南卫视" group-title="卫视",海南卫视
+#EXTINF:-1 tvg-name="海南卫视" tvg-logo="https://myepg.org/Logo/海南卫视.png" group-title="卫视",海南卫视
 http://124.90.44.40:6060/010/2/20002000000000010000000002776012/index.m3u8?virtualDomain=010.live_hls.zte.com
-#EXTINF:-1 tvg-name="河北卫视" group-title="卫视",河北卫视
+#EXTINF:-1 tvg-name="河北卫视" tvg-logo="https://myepg.org/Logo/河北卫视.png" group-title="卫视",河北卫视
 http://124.90.44.40:6060/010/2/00000001000000060000000000000582/index.m3u8?virtualDomain=010.live_hls.zte.com
-#EXTINF:-1 tvg-name="河南卫视" group-title="卫视",河南卫视
+#EXTINF:-1 tvg-name="河南卫视" tvg-logo="https://myepg.org/Logo/河南卫视.png" group-title="卫视",河南卫视
 http://124.90.44.40:6060/010/2/00000001000000060000000000000586/index.m3u8?virtualDomain=010.live_hls.zte.com
-#EXTINF:-1 tvg-name="湖北卫视" group-title="卫视",湖北卫视
+#EXTINF:-1 tvg-name="湖北卫视" tvg-logo="https://myepg.org/Logo/湖北卫视.png" group-title="卫视",湖北卫视
 http://124.90.44.40:6060/010/2/00000001000000060000000000000461/index.m3u8?virtualDomain=010.live_hls.zte.com
-#EXTINF:-1 tvg-name="湖南卫视" group-title="卫视",湖南卫视
+#EXTINF:-1 tvg-name="湖南卫视" tvg-logo="https://myepg.org/Logo/湖南卫视.png" group-title="卫视",湖南卫视
 http://124.90.44.40:6060/010/2/00000001000000060000000000000394/index.m3u8?virtualDomain=010.live_hls.zte.com
 #EXTINF:-1 tvg-name="湖南卫视4K" group-title="卫视",湖南卫视4K
 http://124.90.44.40:6060/010/2/00000009000000060000000000002069/index.m3u8?virtualDomain=010.live_hls.zte.com
-#EXTINF:-1 tvg-name="吉林卫视" group-title="卫视",吉林卫视
+#EXTINF:-1 tvg-name="吉林卫视" tvg-logo="https://myepg.org/Logo/吉林卫视.png" group-title="卫视",吉林卫视
 http://124.90.44.40:6060/010/2/20002000000000010000000002776032/index.m3u8?virtualDomain=010.live_hls.zte.com
-#EXTINF:-1 tvg-name="江苏卫视" group-title="卫视",江苏卫视
+#EXTINF:-1 tvg-name="江苏卫视" tvg-logo="https://myepg.org/Logo/江苏卫视.png" group-title="卫视",江苏卫视
 http://124.90.44.40:6060/010/2/00000001000000060000000000000450/index.m3u8?virtualDomain=010.live_hls.zte.com
 #EXTINF:-1 tvg-name="江苏卫视4K" group-title="卫视",江苏卫视4K
 http://124.90.44.40:6060/010/2/00000009000000060000000000002071/index.m3u8?virtualDomain=010.live_hls.zte.com
-#EXTINF:-1 tvg-name="江西卫视" group-title="卫视",江西卫视
+#EXTINF:-1 tvg-name="江西卫视" tvg-logo="https://myepg.org/Logo/江西卫视.png" group-title="卫视",江西卫视
 http://124.90.44.40:6060/010/2/00000001000000060000000000000587/index.m3u8?virtualDomain=010.live_hls.zte.com
-#EXTINF:-1 tvg-name="辽宁卫视" group-title="卫视",辽宁卫视
+#EXTINF:-1 tvg-name="辽宁卫视" tvg-logo="https://myepg.org/Logo/辽宁卫视.png" group-title="卫视",辽宁卫视
 http://124.90.44.40:6060/010/2/00000001000000060000000000000583/index.m3u8?virtualDomain=010.live_hls.zte.com
-#EXTINF:-1 tvg-name="内蒙古卫视" group-title="卫视",内蒙古卫视
+#EXTINF:-1 tvg-name="内蒙古卫视" tvg-logo="https://myepg.org/Logo/内蒙古卫视.png" group-title="卫视",内蒙古卫视
 http://124.90.44.40:6060/010/2/00000001000000060000000000000593/index.m3u8?virtualDomain=010.live_hls.zte.com
-#EXTINF:-1 tvg-name="宁夏卫视" group-title="卫视",宁夏卫视
+#EXTINF:-1 tvg-name="宁夏卫视" tvg-logo="https://myepg.org/Logo/宁夏卫视.png" group-title="卫视",宁夏卫视
 http://124.90.44.40:6060/010/2/00000009000000060000000000002053/index.m3u8?virtualDomain=010.live_hls.zte.com
-#EXTINF:-1 tvg-name="青海卫视" group-title="卫视",青海卫视
+#EXTINF:-1 tvg-name="青海卫视" tvg-logo="https://myepg.org/Logo/青海卫视.png" group-title="卫视",青海卫视
 http://124.90.44.40:6060/010/2/20002000000000010000000002775980/index.m3u8?virtualDomain=010.live_hls.zte.com
-#EXTINF:-1 tvg-name="山东卫视" group-title="卫视",山东卫视
+#EXTINF:-1 tvg-name="山东卫视" tvg-logo="https://myepg.org/Logo/山东卫视.png" group-title="卫视",山东卫视
 http://124.90.44.40:6060/010/2/00000001000000060000000000000436/index.m3u8?virtualDomain=010.live_hls.zte.com
 #EXTINF:-1 tvg-name="山东卫视4K" group-title="卫视",山东卫视4K
 http://124.90.44.40:6060/010/2/00000009000000060000000000002073/index.m3u8?virtualDomain=010.live_hls.zte.com
-#EXTINF:-1 tvg-name="山西卫视" group-title="卫视",山西卫视
+#EXTINF:-1 tvg-name="山西卫视" tvg-logo="https://myepg.org/Logo/山西卫视.png" group-title="卫视",山西卫视
 http://124.90.44.40:6060/010/2/20002000000000010000000002776020/index.m3u8?virtualDomain=010.live_hls.zte.com
-#EXTINF:-1 tvg-name="陕西卫视" group-title="卫视",陕西卫视
+#EXTINF:-1 tvg-name="陕西卫视" tvg-logo="https://myepg.org/Logo/陕西卫视.png" group-title="卫视",陕西卫视
 http://124.90.44.40:6060/010/2/20002000000000010000000002776000/index.m3u8?virtualDomain=010.live_hls.zte.com
-#EXTINF:-1 tvg-name="深圳卫视" group-title="卫视",深圳卫视
+#EXTINF:-1 tvg-name="深圳卫视" tvg-logo="https://myepg.org/Logo/深圳卫视4K.png" group-title="卫视",深圳卫视
 http://124.90.44.40:6060/010/2/00000001000000060000000000000393/index.m3u8?virtualDomain=010.live_hls.zte.com
 #EXTINF:-1 tvg-name="深圳卫视4K" group-title="卫视",深圳卫视4K
 http://124.90.44.40:6060/010/2/01000010000000060000000000002878/index.m3u8?virtualDomain=010.live_hls.zte.com
-#EXTINF:-1 tvg-name="四川卫视" group-title="卫视",四川卫视
+#EXTINF:-1 tvg-name="四川卫视" tvg-logo="https://myepg.org/Logo/四川卫视.png" group-title="卫视",四川卫视
 http://124.90.44.40:6060/010/2/00000001000000060000000000000581/index.m3u8?virtualDomain=010.live_hls.zte.com
 #EXTINF:-1 tvg-name="四川卫视4K" group-title="卫视",四川卫视4K
 http://124.90.44.40:6060/010/2/00000009000000060000000000002075/index.m3u8?virtualDomain=010.live_hls.zte.com
-#EXTINF:-1 tvg-name="天津卫视" group-title="卫视",天津卫视
+#EXTINF:-1 tvg-name="天津卫视" tvg-logo="https://myepg.org/Logo/天津卫视.png" group-title="卫视",天津卫视
 http://124.90.44.40:6060/010/2/00000001000000060000000000000365/index.m3u8?virtualDomain=010.live_hls.zte.com
-#EXTINF:-1 tvg-name="西藏卫视" group-title="卫视",西藏卫视
+#EXTINF:-1 tvg-name="西藏卫视" tvg-logo="https://myepg.org/Logo/西藏卫视.png" group-title="卫视",西藏卫视
 http://124.90.44.40:6060/010/2/00000009000000060000000000002057/index.m3u8?virtualDomain=010.live_hls.zte.com
-#EXTINF:-1 tvg-name="新疆卫视" group-title="卫视",新疆卫视
+#EXTINF:-1 tvg-name="新疆卫视" tvg-logo="https://myepg.org/Logo/新疆卫视.png" group-title="卫视",新疆卫视
 http://124.90.44.40:6060/010/2/00000009000000060000000000002051/index.m3u8?virtualDomain=010.live_hls.zte.com
-#EXTINF:-1 tvg-name="云南卫视" group-title="卫视",云南卫视
+#EXTINF:-1 tvg-name="云南卫视" tvg-logo="https://myepg.org/Logo/云南卫视.png" group-title="卫视",云南卫视
 http://124.90.44.40:6060/010/2/20002000000000010000000002776036/index.m3u8?virtualDomain=010.live_hls.zte.com
-#EXTINF:-1 tvg-name="浙江卫视" group-title="卫视",浙江卫视
+#EXTINF:-1 tvg-name="浙江卫视" tvg-logo="https://myepg.org/Logo/浙江卫视.png" group-title="卫视",浙江卫视
 http://124.90.44.40:6060/010/2/00000001000000060000000000000392/index.m3u8?virtualDomain=010.live_hls.zte.com
 #EXTINF:-1 tvg-name="浙江卫视4K" group-title="卫视",浙江卫视4K
 http://124.90.44.40:6060/010/2/00000009000000060000000000002065/index.m3u8?virtualDomain=010.live_hls.zte.com
-#EXTINF:-1 tvg-name="东南卫视" group-title="卫视",东南卫视
+#EXTINF:-1 tvg-name="东南卫视" tvg-logo="https://myepg.org/Logo/东南卫视.png" group-title="卫视",东南卫视
 http://124.90.44.40:6060/010/2/00000001000000060000000000000588/index.m3u8?virtualDomain=010.live_hls.zte.com
-#EXTINF:-1 tvg-name="兵团卫视" group-title="卫视",兵团卫视
+#EXTINF:-1 tvg-name="兵团卫视" tvg-logo="https://myepg.org/Logo/兵团卫视.png" group-title="卫视",兵团卫视
 http://124.90.44.40:6060/010/2/00000009000000060000000000002055/index.m3u8?virtualDomain=010.live_hls.zte.com
-#EXTINF:-1 tvg-name="黑龙江" group-title="卫视",黑龙江
+#EXTINF:-1 tvg-name="黑龙江" tvg-logo="https://myepg.org/Logo/黑龙江卫视.png" group-title="卫视",黑龙江
 http://124.90.44.40:6060/010/2/00000001000000060000000000000462/index.m3u8?virtualDomain=010.live_hls.zte.com
-#EXTINF:-1 tvg-name="浙江经视" group-title="浙江",浙江经视
+#EXTINF:-1 tvg-name="浙江经视" tvg-logo="https://myepg.org/Logo/浙江经济生活.png" group-title="浙江",浙江经视
 http://124.90.44.40:6060/010/2/00000001000000060000000000000572/index.m3u8?virtualDomain=010.live_hls.zte.com
-#EXTINF:-1 tvg-name="浙江公共新闻" group-title="浙江",浙江公共新闻
+#EXTINF:-1 tvg-name="浙江公共新闻" tvg-logo="https://myepg.org/Logo/浙江公共新闻.png" group-title="浙江",浙江公共新闻
 http://124.90.44.40:6060/010/2/00000001000000060000000000000579/index.m3u8?virtualDomain=010.live_hls.zte.com
-#EXTINF:-1 tvg-name="教科影视" group-title="浙江",教科影视
+#EXTINF:-1 tvg-name="教科影视" tvg-logo="https://myepg.org/Logo/浙江教科影视.png" group-title="浙江",教科影视
 http://124.90.44.40:6060/010/2/00000001000000060000000000000576/index.m3u8?virtualDomain=010.live_hls.zte.com
-#EXTINF:-1 tvg-name="民生休闲" group-title="浙江",民生休闲
+#EXTINF:-1 tvg-name="民生休闲" tvg-logo="https://myepg.org/Logo/浙江民生休闲.png" group-title="浙江",民生休闲
 http://124.90.44.40:6060/010/2/00000001000000060000000000000578/index.m3u8?virtualDomain=010.live_hls.zte.com
-#EXTINF:-1 tvg-name="钱江" group-title="浙江",钱江
+#EXTINF:-1 tvg-name="钱江" tvg-logo="https://myepg.org/Logo/钱江频道.png" group-title="浙江",钱江
 http://124.90.44.40:6060/010/2/00000001000000060000000000000571/index.m3u8?virtualDomain=010.live_hls.zte.com
-#EXTINF:-1 tvg-name="之江纪录" group-title="浙江",之江纪录
+#EXTINF:-1 tvg-name="之江纪录" tvg-logo="https://myepg.org/Logo/之江纪录.png" group-title="浙江",之江纪录
 http://124.90.44.40:6060/010/2/01000010000000060000000000002844/index.m3u8?virtualDomain=010.live_hls.zte.com
 #EXTINF:-1 tvg-name="杭州导视" group-title="地方",杭州导视
 http://124.90.44.40:6060/010/2/00000001000000060000000000000787/index.m3u8?virtualDomain=010.live_hls.zte.com
-#EXTINF:-1 tvg-name="杭州生活" group-title="地方",杭州生活
+#EXTINF:-1 tvg-name="杭州生活" tvg-logo="https://myepg.org/Logo/杭州生活.png" group-title="地方",杭州生活
 http://124.90.44.40:6060/010/2/00000001000000060000000000000784/index.m3u8?virtualDomain=010.live_hls.zte.com
-#EXTINF:-1 tvg-name="杭州影视" group-title="地方",杭州影视
+#EXTINF:-1 tvg-name="杭州影视" tvg-logo="https://myepg.org/Logo/杭州影视.png" group-title="地方",杭州影视
 http://124.90.44.40:6060/010/2/00000001000000060000000000000785/index.m3u8?virtualDomain=010.live_hls.zte.com
-#EXTINF:-1 tvg-name="杭州综合" group-title="地方",杭州综合
+#EXTINF:-1 tvg-name="杭州综合" tvg-logo="https://myepg.org/Logo/杭州综合.png" group-title="地方",杭州综合
 http://124.90.44.40:6060/010/2/00000001000000060000000000000782/index.m3u8?virtualDomain=010.live_hls.zte.com
 #EXTINF:-1 tvg-name="宁波都市" group-title="地方",宁波都市
 http://124.90.44.40:6060/010/2/00000001000000060000000000000790/index.m3u8?virtualDomain=010.live_hls.zte.com
 #EXTINF:-1 tvg-name="宁波生活" group-title="地方",宁波生活
 http://124.90.44.40:6060/010/2/00000001000000060000000000000789/index.m3u8?virtualDomain=010.live_hls.zte.com
-#EXTINF:-1 tvg-name="宁波影视" group-title="地方",宁波影视
+#EXTINF:-1 tvg-name="宁波影视" tvg-logo="https://myepg.org/Logo/宁波影视剧.png" group-title="地方",宁波影视
 http://124.90.44.40:6060/010/2/00000001000000060000000000000791/index.m3u8?virtualDomain=010.live_hls.zte.com
-#EXTINF:-1 tvg-name="宁波综合" group-title="地方",宁波综合
+#EXTINF:-1 tvg-name="宁波综合" tvg-logo="https://myepg.org/Logo/宁波新闻综合.png" group-title="地方",宁波综合
 http://124.90.44.40:6060/010/2/00000001000000060000000000000600/index.m3u8?virtualDomain=010.live_hls.zte.com
 #EXTINF:-1 tvg-name="青少体育" group-title="地方",青少体育
 http://124.90.44.40:6060/010/2/00000001000000060000000000000786/index.m3u8?virtualDomain=010.live_hls.zte.com
@@ -165,35 +165,35 @@ http://124.90.44.40:6060/010/2/00000001000000060000000000000786/index.m3u8?virtu
 http://124.90.44.40:6060/010/2/01000010000000060000000000002838/index.m3u8?virtualDomain=010.live_hls.zte.com
 #EXTINF:-1 tvg-name="衢州一套" group-title="地方",衢州一套
 http://124.90.44.40:6060/010/2/01000010000000060000000000002837/index.m3u8?virtualDomain=010.live_hls.zte.com
-#EXTINF:-1 tvg-name="绍兴一套" group-title="地方",绍兴一套
+#EXTINF:-1 tvg-name="绍兴一套" tvg-logo="https://myepg.org/Logo/绍兴新闻综合.png" group-title="地方",绍兴一套
 http://124.90.44.40:6060/010/2/00000001000000060000000000000496/index.m3u8?virtualDomain=010.live_hls.zte.com
-#EXTINF:-1 tvg-name="温州一套" group-title="地方",温州一套
+#EXTINF:-1 tvg-name="温州一套" tvg-logo="https://myepg.org/Logo/温州新闻综合.png" group-title="地方",温州一套
 http://124.90.44.40:6060/010/2/00000001000000060000000000000490/index.m3u8?virtualDomain=010.live_hls.zte.com
-#EXTINF:-1 tvg-name="西湖明珠" group-title="地方",西湖明珠
+#EXTINF:-1 tvg-name="西湖明珠" tvg-logo="https://myepg.org/Logo/杭州明珠.png" group-title="地方",西湖明珠
 http://124.90.44.40:6060/010/2/00000001000000060000000000000783/index.m3u8?virtualDomain=010.live_hls.zte.com
-#EXTINF:-1 tvg-name="金华新闻综合" group-title="地方",金华新闻综合
+#EXTINF:-1 tvg-name="金华新闻综合" tvg-logo="https://myepg.org/Logo/金华新闻综合.png" group-title="地方",金华新闻综合
 http://124.90.44.40:6060/010/2/00000001000000060000000000000498/index.m3u8?virtualDomain=010.live_hls.zte.com
 #EXTINF:-1 tvg-name="台州新闻综合" group-title="地方",台州新闻综合
 http://124.90.44.40:6060/010/2/00000009000000060000000000002105/index.m3u8?virtualDomain=010.live_hls.zte.com
-#EXTINF:-1 tvg-name="CETV1" group-title="教育",CETV1
+#EXTINF:-1 tvg-name="CETV1" tvg-logo="https://myepg.org/Logo/CETV1.png" group-title="教育",CETV1
 http://124.90.44.40:6060/010/2/00000001000000060000000000000432/index.m3u8?virtualDomain=010.live_hls.zte.com
-#EXTINF:-1 tvg-name="CETV4" group-title="教育",CETV4
+#EXTINF:-1 tvg-name="CETV4" tvg-logo="https://myepg.org/Logo/CETV4.png" group-title="教育",CETV4
 http://124.90.44.40:6060/010/2/00000001000000060000000000000632/index.m3u8?virtualDomain=010.live_hls.zte.com
-#EXTINF:-1 tvg-name="北京KAKU少儿" group-title="少儿",北京KAKU少儿
+#EXTINF:-1 tvg-name="北京KAKU少儿" tvg-logo="https://myepg.org/Logo/卡酷少儿.png" group-title="少儿",北京KAKU少儿
 http://124.90.44.40:6060/010/2/01000010000000060000000000002854/index.m3u8?virtualDomain=010.live_hls.zte.com
 #EXTINF:-1 tvg-name="哈哈炫动" group-title="少儿",哈哈炫动
 http://124.90.44.40:6060/010/2/00000001000000060000000000000431/1000.m3u8?virtualDomain=010.live_hls.zte.com
-#EXTINF:-1 tvg-name="金鹰卡通" group-title="少儿",金鹰卡通
+#EXTINF:-1 tvg-name="金鹰卡通" tvg-logo="https://myepg.org/Logo/金鹰卡通.png" group-title="少儿",金鹰卡通
 http://124.90.44.40:6060/010/2/00000001000000060000000000000430/index.m3u8?virtualDomain=010.live_hls.zte.com
-#EXTINF:-1 tvg-name="浙江少儿" group-title="少儿",浙江少儿
+#EXTINF:-1 tvg-name="浙江少儿" tvg-logo="https://myepg.org/Logo/浙江少儿.png" group-title="少儿",浙江少儿
 http://124.90.44.40:6060/010/2/00000001000000060000000000000580/index.m3u8?virtualDomain=010.live_hls.zte.com
-#EXTINF:-1 tvg-name="北京纪实科教" group-title="数字/特色",北京纪实科教
+#EXTINF:-1 tvg-name="北京纪实科教" tvg-logo="https://myepg.org/Logo/纪实科教.png" group-title="数字/特色",北京纪实科教
 http://124.90.44.40:6060/010/2/01000010000000060000000000002855/index.m3u8?virtualDomain=010.live_hls.zte.com
 #EXTINF:-1 tvg-name="爱看熊猫" group-title="数字/特色",爱看熊猫
 http://124.90.44.40:6060/010/2/01000010000000060000000000002802/index.m3u8?virtualDomain=010.live_hls.zte.com
 #EXTINF:-1 tvg-name="大熊猫的一天" group-title="数字/特色",大熊猫的一天
 http://124.90.44.40:6060/010/2/01000010000000060000000000002804/index.m3u8?virtualDomain=010.live_hls.zte.com
-#EXTINF:-1 tvg-name="法治天地" group-title="数字/特色",法治天地
+#EXTINF:-1 tvg-name="法治天地" tvg-logo="https://myepg.org/Logo/法治天地.png" group-title="数字/特色",法治天地
 http://124.90.44.40:6060/010/2/01000010000000060000000000002816/index.m3u8?virtualDomain=010.live_hls.zte.com
 #EXTINF:-1 tvg-name="熊猫宝宝幼儿园" group-title="数字/特色",熊猫宝宝幼儿园
 http://124.90.44.40:6060/010/2/01000010000000060000000000002803/index.m3u8?virtualDomain=010.live_hls.zte.com
